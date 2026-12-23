@@ -243,8 +243,6 @@ From hardware IoT teams wiring LoRa modules to full-stack squads shipping React 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=harish040120&color=00D4FF&style=flat-square&label=Profile+Views)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=harish040120&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
 ---
 
 ```
